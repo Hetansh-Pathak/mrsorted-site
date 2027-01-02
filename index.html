@@ -114,13 +114,14 @@
   @media (prefers-reduced-motion: reduce) { .dot, .orb, .phone { animation: none; } .tile { transition: none; } }
   @media (max-width: 960px) {
     .hero { grid-template-columns: 1fr; padding-top: 12px; }
-    .stage { order: -1; height: 560px; transform: scale(.86); margin: -20px 0 -60px; }
+    .stage { order: -1; height: 560px; transform: scale(.86); margin: -20px 0 -14px; }
     .tiles { grid-template-columns: repeat(3, 1fr); gap: 10px; } .tile svg { width: 52px; height: 52px; } .tile img { width: 60px; height: 60px; } .tile { font-size: 12.5px; padding: 16px 6px 12px; }
     .steps { grid-template-columns: 1fr; }
     .lead { font-size: 17px; } .unit { min-width: 0; flex: 1; } .unit b { font-size: 32px; }
     .pill { font-size: 11px; padding: 8px 12px; }
     .services, .how { padding: 56px 0; }
   }
+  @media (max-width: 380px) { .count { gap: 8px; } .unit { padding-left: 6px; padding-right: 6px; } .unit span { letter-spacing: .1em; } }
 </style>
 </head>
 <body>
