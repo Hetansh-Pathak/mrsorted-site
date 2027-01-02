@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MrSorted: home services, sorted. Launching soon in Jamnagar</title>
 <meta name="description" content="MrSorted is launching soon: 24 home services, from electricians and plumbers to AC, cleaning and more, at a fixed price you see before you book. Starting in Jamnagar.">
-<meta name="theme-color" content="#2456E6">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:title" content="MrSorted: home services, sorted">
 <meta property="og:description" content="24 home services. Launching soon in Jamnagar. A fixed price you see before you book.">
 <meta property="og:type" content="website">
@@ -195,6 +195,28 @@
   }
   @media (max-width: 380px) { .unit { padding-right: 11px; } .unit + .unit { padding-left: 11px; } .place { font-size: 14px; } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .phone, .card { animation: none; } .btn, .filter button { transition: none; } }
+
+  /* design 2: daylight */
+  .top { background: #fff; color: var(--ink); } .brand .tick { background: var(--blue); color: #fff; } .place { color: var(--ink-muted); }
+  .hero { display: block; position: relative; min-height: 0; padding-bottom: 8px; }
+  .pitch { text-align: center; padding: 44px 0 0; }
+  .kicker { color: var(--blue); } h1 { font-size: clamp(42px, 8vw, 112px); } h1 .soon { color: var(--blue); }
+  .lead { color: var(--ink-muted); margin: 0 auto; max-width: 560px; } .lead b { color: var(--ink); }
+  .cta { justify-content: center; margin-top: 30px; } .hero .btn.ghost { color: var(--ink); border-color: #B9C5DC; } .hero .btn.ghost:hover { border-color: var(--ink); } .hero .btn:focus-visible { outline-color: var(--blue); }
+  .fan img { position: absolute; width: 132px; height: 132px; border-radius: 34px; object-fit: cover; box-shadow: 0 22px 40px -18px rgba(15,27,51,.45); }
+  .fan img:nth-child(1) { left: 0; top: 40px; transform: rotate(-7deg); } .fan img:nth-child(2) { left: 92px; top: 300px; width: 152px; height: 152px; transform: rotate(5deg); } .fan img:nth-child(3) { left: -34px; top: 452px; transform: rotate(-4deg); }
+  .fan img:nth-child(4) { right: 0; top: 30px; transform: rotate(6deg); } .fan img:nth-child(5) { right: 84px; top: 306px; width: 152px; height: 152px; transform: rotate(-5deg); } .fan img:nth-child(6) { right: -34px; top: 456px; transform: rotate(4deg); }
+  .panel { position: relative; margin-top: 190px; background: var(--blue); color: #fff; border-radius: 44px; display: grid; grid-template-columns: minmax(0, 1fr) 340px minmax(0, 1fr); gap: 20px; align-items: center; height: 470px; padding: 0 48px; }
+  .pm { position: relative; align-self: stretch; overflow: hidden; margin-top: -140px; } .pm .phone { top: 0; animation: none; box-shadow: none; }
+  .until { font-weight: 800; font-size: 21px; line-height: 1.25; max-width: 10em; } .panel .count { margin-top: 24px; display: grid; grid-template-columns: repeat(2, auto); justify-content: start; gap: 18px 34px; }
+  .panel .unit, .panel .unit + .unit { padding: 0; border: 0; } .panel .unit b { font-size: 54px; }
+  .pr { display: grid; gap: 20px; justify-self: end; max-width: 260px; font-weight: 800; font-size: 19px; line-height: 1.25; } .pr li { display: flex; gap: 14px; align-items: center; } .pr .tick { width: 40px; height: 40px; border-radius: 13px; background: var(--amber); color: var(--navy); }
+  .block.app { background: #E3EBFD; color: var(--ink); } .app p { color: var(--ink-muted); } .row img { border-color: #E3EBFD; }
+  .close, footer { background: var(--navy); } footer { color: var(--on-navy); } .close p { color: var(--on-navy); }
+  @media (max-width: 1180px) { .fan img { width: 104px !important; height: 104px !important; border-radius: 28px; } .fan img:nth-child(2) { left: 30px; } .fan img:nth-child(5) { right: 30px; } .fan img:nth-child(3), .fan img:nth-child(6) { display: none; } .panel { padding: 0 30px; grid-template-columns: minmax(0, 1fr) 312px minmax(0, 1fr); } }
+  @media (max-width: 960px) { .fan { display: flex; justify-content: center; margin: 36px 0 0; } .fan img, .fan img:nth-child(n) { position: static; display: block; width: clamp(68px, 17vw, 110px) !important; height: clamp(68px, 17vw, 110px) !important; border-radius: 22px; margin: 0 -5px; } .fan img:nth-child(6) { display: none; }
+    .pitch { padding-top: 24px; } .panel { margin-top: 28px; height: auto; grid-template-columns: minmax(0, 1fr); padding: 36px 26px 0; border-radius: 34px; gap: 30px; }
+    .pm { order: 3; margin: 0; height: 420px; } .pr { justify-self: start; gap: 14px; max-width: none; } .until { max-width: none; } .panel .count { display: flex; gap: 0; justify-content: space-between; } .panel .unit b { font-size: clamp(36px, 10vw, 54px); } }
 </style>
 </head>
 <body>
@@ -219,7 +241,14 @@
           <p class="kicker">Something good is coming</p>
           <h1>Home services, <span class="soon">sorted. Soon.</span></h1>
           <p class="lead"><b>24 services</b> in one app: electricians, plumbers, AC, cleaning, salon, repairs and more, at a fixed price you see before you book.</p>
-
+          <div class="cta">
+            <a class="btn primary" href="mailto:support@handyfix.in?subject=Tell%20me%20when%20MrSorted%20launches">Tell me when it's live</a>
+            <a class="btn ghost" href="#services">See all services</a>
+          </div>
+        </div>
+        <div class="fan" aria-hidden="true"><img src="img/electrician.webp" alt="" width="256" height="256"><img src="img/painting.webp" alt="" width="256" height="256"><img src="img/salon.webp" alt="" width="256" height="256"><img src="img/home-cleaning.webp" alt="" width="256" height="256"><img src="img/gardening.webp" alt="" width="256" height="256"><img src="img/ac-service.webp" alt="" width="256" height="256"></div>
+        <div class="panel">
+          <div class="pl"><p class="until">Until we go live in Jamnagar</p>
           <div class="count" id="count" role="group" aria-label="Time until launch">
             <div class="unit"><b id="d">00</b><span>Days</span></div>
             <div class="unit"><b id="h">00</b><span>Hours</span></div>
@@ -228,14 +257,8 @@
           </div>
           <p class="live" id="live">We're live. Open the MrSorted app.</p>
 
-          <div class="cta">
-            <a class="btn primary" href="mailto:support@handyfix.in?subject=Tell%20me%20when%20MrSorted%20launches">Tell me when it's live</a>
-            <a class="btn ghost" href="#services">See all services</a>
           </div>
-        </div>
-
-        <div class="stage" aria-hidden="true">
-          <span class="ring a"></span><span class="ring b"></span><span class="ring c"></span>
+          <div class="pm" aria-hidden="true">
           <div class="phone">
             <div class="screen">
               <span class="notch"></span>
@@ -256,10 +279,8 @@
               <div class="pprice"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>The price you see is the most you pay</div>
             </div>
           </div>
-          <div class="card c1"><img src="img/ac-service.webp" alt="" width="256" height="256">AC service</div>
-          <div class="card c2"><img src="img/painting.webp" alt="" width="256" height="256">Painting</div>
-          <div class="card c3"><img src="img/salon.webp" alt="" width="256" height="256">Salon</div>
-          <div class="card c4"><img src="img/gardening.webp" alt="" width="256" height="256">Gardening</div>
+          </div>
+          <ul class="pr"><li><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Fixed price before you book</li><li><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Verified pros from your own city</li><li><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>24 services in one app</li></ul>
         </div>
       </section>
     </main>
