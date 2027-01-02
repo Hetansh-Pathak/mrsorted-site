@@ -15,7 +15,9 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Mr.Sorted: home services, sorted. Soon.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico?v=2" sizes="48x48">
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/app-icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -52,7 +54,7 @@
   .top { position: relative; background: var(--blue); color: #fff; overflow: hidden; }
   header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 24px; padding-bottom: 24px; }
   .brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; }
-  .brand .tick { width: 40px; height: 40px; border-radius: 12px; background: #fff; color: var(--blue); }
+  .brand .logo { width: 50px; height: 48px; flex: none; }
   .word { font-weight: 900; font-size: 23px; letter-spacing: -.02em; }
   nav { display: flex; align-items: center; gap: 32px; font-weight: 700; font-size: 16px; }
   nav a { text-decoration: none; padding: 10px 0; }
@@ -197,7 +199,7 @@
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .phone, .card { animation: none; } .btn, .filter button { transition: none; } }
 
   /* design 2: daylight */
-  .top { background: #fff; color: var(--ink); } .brand .tick { background: var(--blue); color: #fff; } .place { color: var(--ink-muted); }
+  .top { background: #fff; color: var(--ink); } .place { color: var(--ink-muted); }
   .hero { display: block; position: relative; min-height: 0; padding-bottom: 8px; }
   .pitch { text-align: center; padding: 44px 0 0; }
   .kicker { color: var(--blue); } h1 { font-size: clamp(42px, 8vw, 112px); } h1 .soon { color: var(--blue); }
@@ -304,7 +306,7 @@
     <header>
       <div class="wrap">
         <a class="brand" href="/" aria-label="Mr.Sorted home">
-          <span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <img class="logo" src="assets/logo.svg" alt="" width="50" height="48">
           <span class="word">Mr.Sorted</span>
         </a>
         <nav aria-label="Main">
