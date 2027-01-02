@@ -219,7 +219,7 @@
     .pm { order: 3; margin: 0; height: 420px; } .pr { justify-self: start; gap: 14px; max-width: none; } .until { max-width: none; } .panel .count { display: flex; gap: 0; justify-content: space-between; } .panel .unit b { font-size: clamp(36px, 10vw, 54px); } }
 
   /* opening film: shown once per visit, skipped for reduced motion, data saver and without scripts */
-  .intro { position: fixed; inset: 0; z-index: 100; overflow: hidden; background: #ECF1F9; transition: opacity .35s ease; }
+  .intro { position: fixed; inset: 0; z-index: 100; overflow: hidden; background: #EBF1F9; transition: opacity .35s ease; }
   .intro[hidden] { display: none; }
   .intro.out { opacity: 0; pointer-events: none; }
   .intro video { position: absolute; display: block; max-width: none; opacity: 0; transition: opacity .2s; -webkit-mask-image: linear-gradient(#0000 1%, #000 9%, #000 88%, #0000 99%); mask-image: linear-gradient(#0000 1%, #000 9%, #000 88%, #0000 99%); }
@@ -285,6 +285,7 @@
       if (t > OPEN) {                                                      // the site opens in his wake
         var soft = .55 * k, heel = W / 2 + (at(BODY, t) - .75) * k, e = -soft + (heel + soft) * ease((t - OPEN) / .55);
         var m = "linear-gradient(97deg, transparent " + (e - soft) + "px, #000 " + e + "px)";
+        skip.style.opacity = word.style.opacity = 1 - ease((t - OPEN) / .35);
         root.style.webkitMaskImage = m; root.style.maskImage = m; root.style.pointerEvents = "none";
         if (e - soft > W * 1.04) return finish(true);
       }
